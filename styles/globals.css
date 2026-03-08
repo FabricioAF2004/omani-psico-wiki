@@ -1,0 +1,88 @@
+html, body {
+  padding: 0;
+  margin: 0;
+  min-height: 100%;
+  background: #0f172a;
+}
+
+body {
+  overflow-x: hidden;
+}
+x
+* {
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: none;
+  background: #6c63ff;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: white;
+  border-bottom: 1px solid #eee;
+}
+
+.nav-links a {
+  margin-left: 20px;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.action-card {
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.article {
+  max-width: 800px;
+  margin: auto;
+  padding: 40px;
+}
+
+.tool{
+  background:#333;
+  border:none;
+  color:white;
+  padding:8px;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+.tool:hover{
+  background:#555;
+}
+
+.edit-box{
+  border:1px solid rgba(255,255,255,0.15);
+  border-radius:8px;
+  padding:8px;
+  margin:6px 0;
+  transition:0.2s;
+}
+
+.edit-box:hover{
+  border:1px solid rgba(255,255,255,0.35);
+}
